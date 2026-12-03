@@ -1,0 +1,67 @@
+# pip-only requirements for the urban-land-projections analysis
+# Conservative minimum versions; tested against Python 3.13.
+#
+# The three env files and how they relate:
+#   environment.yml       Main install route. Conda-forge gives the GDAL/
+#                         rasterio/PROJ binaries cleanly, so start there.
+#   requirements.txt      THIS FILE. Minimum (>=) floors for a pip-only install.
+#   environment.lock.yml  Exact conda + pip versions of a clean environment
+#                         built from environment.yml.
+#
+# Install with:  pip install -r requirements.txt
+# Note: GDAL/PROJ system libraries must be installed first (apt: libgdal-dev libproj-dev).
+
+# Numerics
+numpy>=2.2
+scipy>=1.16
+pandas>=2.3,<4
+scikit-learn>=1.7
+
+# Geospatial
+rasterio>=1.4
+fiona>=1.10
+shapely>=2.1
+pyproj>=3.7
+geopandas>=1.1
+rioxarray>=0.21
+pyogrio>=0.11
+xarray>=2025.11
+netCDF4>=1.7
+cftime>=1.6
+cartopy>=0.25
+
+# Visualisation
+matplotlib>=3.10,<3.13
+Pillow>=11
+cmcrameri>=1.8
+cmocean>=4.0
+plotly>=6.5
+
+# Stats / time-series
+statsmodels>=0.14
+
+# Performance / parallel
+numba>=0.61
+joblib>=1.5
+
+# I/O
+openpyxl>=3.1
+xlsxwriter>=3.2
+python-pptx>=1.0
+PyYAML>=6.0
+tqdm>=4.67
+pyshp>=3.0
+
+# Optional (notebook workflow)
+jupyterlab>=4.4
+ipykernel>=6.29
+
+# Optional (tests/ only)
+pytest>=8
+
+# Optional (01_download/ raw-download scripts only; not the analysis pipeline)
+requests>=2.32
+
+# Earth Engine, for the 01_download/ GEE download notebooks only
+# (not required by the analysis pipeline)
+earthengine-api>=1.0

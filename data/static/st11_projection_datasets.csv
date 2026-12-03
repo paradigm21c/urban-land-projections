@@ -1,0 +1,8 @@
+Dataset,Native urban land representation,Spatial resolution,Projection years used
+CHEN,"7-class LULC, urban = class 6",1 km,2020-2100
+GAO,"Urban land fraction, 0-1",1 km (downscaled from 1/8°),2020-2100
+HE,"impervious surface area,0-100%",1 km,2020-2100
+HOU,IGBP land cover;urban = class 13,1 km,2020-2100
+HUANG,Urban probability 0-1,5 km (resampled to 1 km),2050 only
+LI,"Binary urban/non-urban, 0 / 1",1 km,2020-2100
+ZHANG,"6-class LULC, urban = class 4",1 km,2030-2100

@@ -1,0 +1,15 @@
+Dataset,Native temporal range,Native resolution,Use in this study
+C3S Land Cover,1992–2022 (2000–2022 used),300 m,Main analysis; ED 6 + SI 3 + SI 16
+GHSL GHS-BUILT-S R2023,1975–2030,100 m,Main analysis; ED 6 + SI 3 + SI 16
+GISA,1972–2021,30 m,Main analysis; ED 6 + SI 3 + SI 16
+GISD30,1985–2020 (5-year epochs),30 m,Main analysis; ED 6 + SI 3 + SI 16
+GLC-FCS30,1985–2022,30 m,Main analysis; ED 6 + SI 3 + SI 16
+WSF 1985–2015,1985–2015,30 m,Main analysis; ED 6 + SI 3 + SI 16
+"NLCD (USA, CONUS)",1999–2024,30 m,Validation reference (ED 6 + SI 3)
+CLCD (China mainland),2000–2022,30 m,Validation reference (ED 6 + SI 3)
+"Urban Atlas (Europe, FUA)",2006–2021,vector (0.25 ha),Validation reference (ED 6 + SI 3)
+ESRI 10 m LULC,2017–2024,10 m,Inventory only
+Copernicus LC100,2015–2019,100 m,SI 3 + SI 16
+FROM-GLC10,2017 only,10 m,SI 3 + SI 16
+ESA WorldCover,2021 only,10 m,SI 3 + SI 16
+WSF 2015–2019,2015–2019,10 m,Inventory only

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "urban-land-projections"
+abstract: "Code comparing satellite-observed urban land with SSP-based urban land projections for each country on a 1 km global grid."
+type: software
+version: 1.0.0
+date-released: "2026-11-20"
+license: MIT
+repository-code: "https://github.com/paradigm21c/urban-land-projections"
+authors:
+  - name: "The urban-land-projections authors"
+keywords:
+  - urbanization
+  - SSP scenarios
+  - remote sensing
+  - projection evaluation
+  - land cover

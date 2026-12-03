@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urban-land-projections"
+version = "1.0.0"
+description = "Code comparing satellite-observed urban land with SSP-based urban land projections for each country on a 1 km global grid."
+requires-python = ">=3.13"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

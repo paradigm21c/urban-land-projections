@@ -1,0 +1,27 @@
+{
+  "title": "urban-land-projections",
+  "description": "Code comparing satellite-observed urban land with SSP-based urban land projections for each country on a 1 km global grid.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "The urban-land-projections authors"
+    }
+  ],
+  "keywords": [
+    "urbanization",
+    "SSP scenarios",
+    "remote sensing",
+    "projection evaluation",
+    "land cover"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.YYYYYYY",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

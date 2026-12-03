@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+SPDX-License-Identifier: CC-BY-4.0
+
+This license covers the derived DATA archive for this project (deposited on
+Zenodo). The source CODE is licensed separately under the MIT License (see
+LICENSE).
+
+You are free to share and adapt the data for any purpose, provided you give
+appropriate credit (cite the dataset DOI and the associated publication),
+provide a link to this license, and indicate if changes were made.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by/4.0/
+
+Third-party raw inputs that are referenced (not redeposited) retain their own
+licenses; see 01_download/DATA_SOURCES.md.

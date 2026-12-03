@@ -1,0 +1,9 @@
+Analysis,Families,SSP treatment,Urban land summary
+Fig. 1 grouped trajectories,Five,SSP2; SSP3 sensitivity,"Observed and projected national trajectories; median and interquartile range, across products or families, of each product's or family's land-area-weighted group urban land fraction"
+Fig. 3 baseline and growth,Five,SSP2,2020 projected baseline; 2020–2050 projected slope; country distributions within groups
+Figs. 2 and 5 SSP range,Seven,Separate medians for SSP1–SSP5,Published 2050 endpoints; range is minimum to maximum of five ensemble medians
+Fig. 4 capture and transitions,Five,"Family median within SSP, then median across SSPs",2020 baseline plus 30 × projected slope; observed baseline plus 31 × observed slope
+Supplementary Table 5 baseline and growth headline summaries,Five,Cross-SSP default defined in Supplementary Methods S3,Median observed/projected baseline ratio; aggregate ratio reported separately; growth multiple = 1/median(GR)
+Explanatory models A and B,Five baseline families,Baseline ratio defined in Methods,National baseline capture response; Model B replaces baseline fraction with urban population share
+Global urban land area matching (2050),Seven,"Rescale each family–SSP, then rebuild five-median range","Multiply each national urban land area by Og/Pg,m,k before ensemble medians; retain original 140-country denominator for retention"
+2020 empirical recalibration,Five-family 2020 fit; scenario endpoints,Map each of the five 2050 scenario summaries,Apply fitted observed-on-projected map to endpoints; distinct from global urban land area matching

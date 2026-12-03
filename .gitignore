@@ -1,0 +1,26 @@
+# data: populated from Zenodo, not tracked
+/data/inputs/
+/data/derived/
+/data/SHA256SUMS.txt
+/data/BUNDLE_MANIFEST.tsv
+/data/BUNDLE_VERSION
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# os
+.DS_Store
+
+# credentials
+*.pem
+*.key
+id_rsa*
+.netrc
+.pgpass
+credentials.json
+service-account*.json
+.env
